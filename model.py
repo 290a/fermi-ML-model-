@@ -10,7 +10,7 @@ device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 # ----------------------------------------------------------------------
 # 1. Load data
 # ----------------------------------------------------------------------
-CSV_PATH = "/mnt/user-data/uploads/hts_dataset.csv"
+CSV_PATH = "hts_dataset.csv"  # expects this file in the working dir: /workspaces/fermi-ML-model-
 df = pd.read_csv(CSV_PATH)
 
 FEATURES = ["T0_K", "I_A", "voltage_V", "T_surface_K"]
@@ -175,5 +175,5 @@ torch.save({
     "target": TARGET,
     "train_ramp_idx": train_ramp_idx,
     "test_ramp_idx": test_ramp_idx,
-}, "/mnt/user-data/outputs/surrogate_A_mlp.pt")
-print("\nSaved model to /mnt/user-data/outputs/surrogate_A_mlp.pt")
+}, "surrogate_A_mlp.pt")
+print("\nSaved model to surrogate_A_mlp.pt")
