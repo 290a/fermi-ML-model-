@@ -10,7 +10,7 @@ device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 # ----------------------------------------------------------------------
 # 1. Load data
 # ----------------------------------------------------------------------
-CSV_PATH = "hts_dataset.csv"  # expects this file in the working dir: /workspaces/fermi-ML-model-
+CSV_PATH = "hts_ramp_dataset.csv"  # expects this file in the working dir: /workspaces/fermi-ML-model-
 df = pd.read_csv(CSV_PATH)
 
 FEATURES = ["T0_K", "I_A", "voltage_V", "T_surface_K"]
